@@ -1,5 +1,0 @@
-What is the v4 SDK?
-Bot Builder v4 SDK builds on the feedback and learnings from the prior Bot Builder SDKs. 
-
-When will you add more conversation experiences to the Bot Framework?
-We plan on making continuous improvements to the Bot Framework, including additional channels, but cannot provide a schedule at this time.
